@@ -1,0 +1,19 @@
+.logo img {
+    width: 50px;
+
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    background-color: rgba(170, 195, 219, 0.575);
+}
+
+.margin {
+    padding-top: 20px;
+}
+
+.carousel-item active {
+    background-color: coral;
+    text-align: center;
+}
